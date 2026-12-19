@@ -1,0 +1,44 @@
+name: "CE-CyberOS — EU 2023/1230 & CRA Firmware CycloneDX SBOM"
+description: "100% Pure Rust offline CycloneDX 1.5 SBOM, VEX, and Shannon entropy auditor for EU Machinery Regulation 2023/1230 & CRA."
+author: "BahaTech Software LLC"
+branding:
+  icon: "cpu"
+  color: "blue"
+inputs:
+  manufacturer:
+    description: "OEM / Machine Manufacturer Name"
+    required: false
+    default: "Enterprise OEM"
+  model:
+    description: "Machine or Firmware Model"
+    required: false
+    default: "Controller-v1"
+  stack:
+    description: "PLC / HMI / RTOS Firmware Stack"
+    required: false
+    default: "FreeRTOS + CODESYS + mbedTLS"
+  firmware_path:
+    description: "Optional path to firmware binary for SHA-256 & Shannon entropy fingerprinting"
+    required: false
+    default: ""
+  sbom_output:
+    description: "Output path for generated CycloneDX 1.5 SBOM JSON"
+    required: false
+    default: "cyclonedx-cra-sbom.json"
+runs:
+  using: "composite"
+  steps:
+    - name: Generate EU CRA & 2023/1230 CycloneDX 1.5 SBOM
+      shell: bash
+      run: |
+        cargo build --release --manifest-path "${{ github.action_path }}/Cargo.toml"
+        BIN="${{ github.action_path }}/target/release/ce-cyberos-cra-sbom"
+        echo "### 🦀 CE-CyberOS EU 2023/1230 & CRA Firmware SBOM Report" >> "$GITHUB_STEP_SUMMARY"
+        echo '```text' >> "$GITHUB_STEP_SUMMARY"
+        if [ -n "${{ inputs.firmware_path }}" ] && [ -f "${{ inputs.firmware_path }}" ]; then
+          "$BIN" audit --manufacturer "${{ inputs.manufacturer }}" --model "${{ inputs.model }}" --stack "${{ inputs.stack }}" --firmware "${{ inputs.firmware_path }}" --sbom-out "${{ inputs.sbom_output }}" | tee -a "$GITHUB_STEP_SUMMARY"
+        else
+          "$BIN" audit --manufacturer "${{ inputs.manufacturer }}" --model "${{ inputs.model }}" --stack "${{ inputs.stack }}" --sbom-out "${{ inputs.sbom_output }}" | tee -a "$GITHUB_STEP_SUMMARY"
+        fi
+        echo '```' >> "$GITHUB_STEP_SUMMARY"
+        echo "Official Annex III CE Technical File & Signed Certificate Studio: [omni.bahatechsoftware.com](https://omni.bahatechsoftware.com/ce-cyberos-machinery-cra-sbom.html)" >> "$GITHUB_STEP_SUMMARY"
