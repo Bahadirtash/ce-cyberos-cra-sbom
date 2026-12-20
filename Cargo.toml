@@ -9,6 +9,7 @@ description = "100% Rust EU Machinery Regulation (EU) 2023/1230 & Cyber Resilien
 authors = ["BahaTech Software LLC <admin@bahatechsoftware.com>"]
 repository = "https://github.com/Bahadirtash/ce-cyberos-cra-sbom"
 homepage = "https://omni.bahatechsoftware.com/ce-cyberos-machinery-cra-sbom.html"
+readme = "README.md"
 keywords = ["sbom", "cyclonedx", "mcp", "plc", "cybersecurity"]
 categories = ["command-line-utilities", "development-tools"]
 
