@@ -67,3 +67,17 @@ Browse `ce-cyberos-cra-sbom`'s tool schemas and quality score on [Glama MCP Serv
 ## License
 
 MIT © [BahaTech Software LLC](https://omni.bahatechsoftware.com/)
+
+<!-- BAHATECH-ECOSYSTEM-START -->
+
+## Official Packages, Extensions & Pro License
+
+- **crates.io (100% Pure Rust CLI):** `cargo install ce-cyberos-cra-sbom` — [https://crates.io/crates/ce-cyberos-cra-sbom](https://crates.io/crates/ce-cyberos-cra-sbom)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/ce-cyberos-cra-sbom](https://glama.ai/mcp/servers/@Bahadirtash/ce-cyberos-cra-sbom)
+- **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/ce-cyberos-eu-20231230-cra-sbo/](https://addons.mozilla.org/en-US/firefox/addon/ce-cyberos-eu-20231230-cra-sbo/)
+- **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/ce-cyberos-cra-sbom](https://open-vsx.org/extension/bahatech/ce-cyberos-cra-sbom)
+- **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
+- **Interactive Compliance Guide:** [https://omni.bahatechsoftware.com/guides/eu-cra-cyclonedx-15-sbom-guide-oem.html](https://omni.bahatechsoftware.com/guides/eu-cra-cyclonedx-15-sbom-guide-oem.html)
+- **Instant Pro / Master Pass License (Polar.sh — Card / Apple Pay / Google Pay):** [Buy via Polar.sh](https://buy.polar.sh/polar_cl_SQJuCMV0IDyO6q3ks6YjM3p7coN9bGESHDT8e2dN9FO) • [All 15 Suites Storefront](https://omni.bahatechsoftware.com)
+
+<!-- BAHATECH-ECOSYSTEM-END -->
