@@ -73,7 +73,7 @@ MIT © [BahaTech Software LLC](https://omni.bahatechsoftware.com/)
 ## Official Packages, Extensions & Pro License
 
 - **crates.io (100% Pure Rust CLI):** `cargo install ce-cyberos-cra-sbom` — [https://crates.io/crates/ce-cyberos-cra-sbom](https://crates.io/crates/ce-cyberos-cra-sbom)
-- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/ce-cyberos-cra-sbom](https://glama.ai/mcp/servers/@Bahadirtash/ce-cyberos-cra-sbom)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/Bahadirtash/bahatech-x402-apify](https://glama.ai/mcp/servers/Bahadirtash/bahatech-x402-apify)
 - **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/ce-cyberos-eu-20231230-cra-sbo/](https://addons.mozilla.org/en-US/firefox/addon/ce-cyberos-eu-20231230-cra-sbo/)
 - **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/ce-cyberos-cra-sbom](https://open-vsx.org/extension/bahatech/ce-cyberos-cra-sbom)
 - **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
